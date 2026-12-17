@@ -37,5 +37,22 @@
   <img class="gif" src="merry.gif" alt="Brownie Merry Christmas">
   <p>ブラウニーからメリークリスマス🎄<br>ブロマイドのおまけ動画だよ！</p>
   <p class="small">画像を長押しすると保存できるよ</p>
+
+<script>
+  // 公開期間ゲート: 2026-12-25 00:00 JST から公開
+  (function () {
+    var open = new Date('2026-12-25T00:00:00+09:00');
+    var close = new Date('2027-01-05T00:00:00+09:00');
+    if (new Date() >= close) {
+      document.body.innerHTML =
+        '<p style="color:#5b4a7a;font-size:17px;text-align:center;line-height:1.8">' +
+        '🎄 公開は終了しました 🎄<br>見てくれてありがとう！</p>';
+    } else if (new Date() < open) {
+      document.body.innerHTML =
+        '<p style="color:#5b4a7a;font-size:17px;text-align:center;line-height:1.8">' +
+        '🎄 準備中だよ 🎄<br>12月25日に公開するね！</p>';
+    }
+  })();
+</script>
 </body>
 </html>
